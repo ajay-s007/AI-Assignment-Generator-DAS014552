@@ -34,3 +34,7 @@ Learning & Training Platforms - Generative AI / NLP
 ## Note
 This prototype uses a rule-based template engine.
 It does not connect to an external Generative AI model.
+
+## YouTube Project Demo
+Watch the project demonstration:
+https://youtu.be/l79wDRq9HNQ
